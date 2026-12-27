@@ -1,6 +1,7 @@
 languageCode = 'en-us'
 title = 'Reference documentation for JSON Schema'
 staticDir = [ './vendor/bootstrap-icons/font/fonts', './static' ]
+enableRobotsTXT = true
 
 [pagination]
 pagerSize = 100000000
